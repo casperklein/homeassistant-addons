@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.7.7
+
+- [netbox 4.7.7](https://github.com/netbox-community/netbox/releases/tag/v4.7.7)
+
 ## 4.7.6
 
 - [netbox 4.7.6](https://github.com/netbox-community/netbox/releases/tag/v4.7.6)
