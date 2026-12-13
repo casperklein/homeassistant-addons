@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.11.0.1
+
+This is a maintenance release, with no Pi-hole specific changes.
+
+### Internal
+
+- [DNSCrypt-Proxy 2.1.21](https://github.com/DNSCrypt/dnscrypt-proxy/releases/tag/2.1.21)
+- [supervisor.sh 0.19](https://github.com/casperklein/supervisor.sh/releases/tag/0.19)
+- `NET_RAW` and `SETFCAP` capabilities [explicitly](https://contributors.home-assistant.io/blog/2026/11/06/apps-fewer-default-capabilities/) added.
+
 ## 2026.11.0
 
 - [Pi-hole Blog](https://pi-hole.net/blog/2026/11/11/pi-hole-ftl-v6-9-and-core-v6-6-released/)

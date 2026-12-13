@@ -2,7 +2,7 @@
 FROM	pihole/pihole:2026.11.0 AS pihole
 
 ARG	YQ_VERSION=v4.54.3
-ARG	SV_VERSION=0.18
+ARG	SV_VERSION=0.19
 ARG	TARGETARCH
 
 SHELL	["/bin/bash", "-e", "-o", "pipefail", "-c"]
@@ -143,7 +143,7 @@ RUN	rm /etc/nginx/http.d/default.conf
 # Build dnscrypt-proxy from source #################################################################
 FROM	golang:trixie AS dnscrypt
 
-ARG	DNSCRYPT_VERSION="2.1.20"
+ARG	DNSCRYPT_VERSION="2.1.21"
 ENV	URL="https://github.com/dnscrypt/dnscrypt-proxy/archive/$DNSCRYPT_VERSION.tar.gz"
 
 ENV	DEBIAN_FRONTEND="noninteractive"
